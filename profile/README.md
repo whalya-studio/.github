@@ -7,7 +7,7 @@
 
 <p align="center">
   <img alt="products: 3" src="https://img.shields.io/badge/products-3-438CBF?style=flat-square&labelColor=18243A">
-  <img alt="based in Tehran" src="https://img.shields.io/badge/based%20in-Tehran-B79563?style=flat-square&labelColor=18243A">
+  <img alt="based in the United Kingdom" src="https://img.shields.io/badge/based%20in-United%20Kingdom-B79563?style=flat-square&labelColor=18243A">
   <img alt="English and Persian" src="https://img.shields.io/badge/languages-English%20%2B%20فارسی-397E83?style=flat-square&labelColor=18243A">
 </p>
 
