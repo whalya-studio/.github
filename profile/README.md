@@ -21,7 +21,7 @@
 |:--:|:--|:--|:--|
 | <img src="https://img.shields.io/badge/-%20-438CBF?style=flat-square" alt="" width="12"> | **Whalyom** | Your entire marketing department inside Claude Code: 536 AI agents in 28 departments, 106 commands, 50 rules enforced in code. | [Repository](https://github.com/gilebehnam/whalyom) · [whalyom.com](https://whalyom.com) · open source |
 | <img src="https://img.shields.io/badge/-%20-B79563?style=flat-square" alt="" width="12"> | **Whalory** | Makes the AI you already use write like a professional copywriter, in English and Persian, with local linters. | [Repository](https://github.com/gilebehnam/whalory) · [whalory.com](https://whalory.com) · open-source core |
-| <img src="https://img.shields.io/badge/-%20-397E83?style=flat-square" alt="" width="12"> | **Whalyon** | Short assessments in Persian for people and businesses: 149 tests, each ending in a plain-language report and one next step. All experimental; an assessment, not a diagnosis. | [Repository](https://github.com/gilebehnam/whalyon) · [whalyon.com](https://whalyon.com) · live, in Persian |
+| <img src="https://img.shields.io/badge/-%20-397E83?style=flat-square" alt="" width="12"> | **Whalyon** | Short assessments in Persian for people and businesses: 149 tests, each ending in a plain-language report and one next step. Validity studies are not complete yet; an assessment, not a diagnosis. | [Repository](https://github.com/gilebehnam/whalyon) · [whalyon.com](https://whalyon.com) · live, in Persian |
 
 ## How we build
 
